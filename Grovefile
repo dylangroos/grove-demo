@@ -1,0 +1,5 @@
+GROVE_PROJECT="grove-demo"
+
+setup() {
+    npm install
+}
